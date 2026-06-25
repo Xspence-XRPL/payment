@@ -8,7 +8,7 @@
 A collection of minimal, focused JavaScript examples for sending different types of payments on the XRPL and Xahau networks.
 
 - `xahau/` — Payment examples using the `xahau` library.
-- `xrpl/` — Payment examples using the official `xrpl` library.
+- `xrpl/` — Payment examples using the `xrpl` library.
 
 **Purpose:** Provide clean, copy-paste friendly scripts to quickly learn and experiment with native payments, IOU payments, memos, destination tags, partial payments, and path payments.
 
